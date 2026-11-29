@@ -1,6 +1,6 @@
 /* ================================================================
    CPGE VICTOR HUGO — feuille de styles commune
-   Modifier les couleurs ici : elles seront reprises sur toutes les pages.
+   Les couleurs communes sont définies ici, les variantes par rubrique en fin de fichier.
    1. Couleurs et base | 2. Header | 3. Composants
    4. Accueil | 5. Pages intérieures | 6. Footer | 7. Responsive
    ================================================================ */
@@ -126,7 +126,7 @@ strong { color: var(--ink); }
 .visual-sticker { position: absolute; top: 64px; right: -13px; transform: rotate(9deg); background: #FDF6EA; color: var(--ink); font-family: Georgia,serif; font-style: italic; text-align: center; padding: 18px; border-radius: 50%; box-shadow: 0 14px 30px #172F3030; font-size: 1.05rem; }
 .reasons-grid { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 20px; margin-top: 55px; }
 .reason { text-align: center; padding: 10px 6px; }
-.reason-number { display: grid; place-items: center; width: 74px; height: 74px; border-radius: 50%; margin: 0 auto 19px; background: #E4F2F0; color: var(--turquoise-dark); font-family: Georgia,serif; font-style: italic; font-size: 1.65rem; }
+.reason-icon { display: grid; place-items: center; width: 74px; height: 74px; border-radius: 50%; margin: 0 auto 19px; background: #E4F2F0; color: var(--turquoise-dark); font-size: 1.65rem; }
 .reason h3 { font-size: 1rem; min-height: 40px; margin-bottom: 10px; }
 .reason p { font-size: .86rem; line-height: 1.65; margin: 0; }
 .week-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; }
@@ -244,7 +244,7 @@ strong { color: var(--ink); }
 .faq-answer p { margin: 0; }
 .contact-card { border: 1px solid var(--line); padding: 28px; border-radius: var(--radius); overflow-wrap: anywhere; }
 .contact-icon { display: grid; place-items: center; background: #E1F1EE; color: var(--turquoise-dark); border-radius: 50%; width: 50px; height: 50px; font-size: 1.6rem; }
-.contact-card h2, .simple-card h2 { font-size: 1.5rem; margin-top: 22px; }
+.contact-card h3, .simple-card h2 { font-size: 1.5rem; margin-top: 22px; }
 .contact-card a { color: var(--turquoise-dark); font-weight: 750; }
 .contact-card a:hover { text-decoration: underline; }
 .step-card { position: relative; }
@@ -327,7 +327,7 @@ strong { color: var(--ink); }
   .button-row { align-items: stretch; }
   .button-row .button { flex: 1; }
   .reasons-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 27px 15px; }
-  .reason-number { width: 62px; height: 62px; }
+  .reason-icon { width: 62px; height: 62px; }
   .reason h3 { min-height: unset; }
   .week-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .week-tile .media-slot, .week-tile .cover-image { min-height: 200px; }
@@ -363,3 +363,36 @@ strong { color: var(--ink); }
 .calendar-highlight ul { margin: 0 0 15px; padding-left: 22px; line-height: 1.8; }
 .calendar-highlight li { padding-bottom: 5px; }
 .calendar-highlight strong { color: var(--ink); }
+
+/* La même classe colore la page et son bandeau sur l’accueil. */
+.theme-la-cpge { --turquoise: #2AA2A0; --turquoise-dark: #176D6A; --mist: #F4F8F7; }
+.theme-une-semaine { --turquoise: #478CA7; --turquoise-dark: #285D75; --mist: #EDF6FA; }
+.theme-au-dela-des-cours { --turquoise: #648D6D; --turquoise-dark: #365F42; --mist: #EEF5EE; }
+.theme-temoignages { --turquoise: #A27A9B; --turquoise-dark: #764465; --mist: #F8F0F6; }
+.theme-apres-la-prepa { --turquoise: #B0814D; --turquoise-dark: #79552F; --mist: #FAF4E9; }
+.theme-actualites { --turquoise: #459290; --turquoise-dark: #286161; --mist: #EFF7F6; }
+.theme-faq { --turquoise: #827CBA; --turquoise-dark: #555082; --mist: #F4F1FA; }
+.theme-infos-pratiques { --turquoise: #547FA9; --turquoise-dark: #345D84; --mist: #EFF5FA; }
+.theme-candidater { --turquoise: #B37864; --turquoise-dark: #864B3A; --mist: #FBF2ED; }
+
+body .page-hero,
+#contenu > .section[class*="theme-"],
+.meet-section.theme-infos-pratiques { background: var(--mist); }
+.adventure-section.theme-au-dela-des-cours { background: var(--turquoise-dark); }
+.meetings-home { padding-block: clamp(30px, 5vw, 60px); }
+.meeting-list { margin: 0 0 20px; }
+.meeting-list dt { color: var(--turquoise-dark); font-weight: 750; margin-top: 16px; }
+.meeting-list dt small { margin-inline-start: .4em; color: var(--ink-soft); }
+.meeting-list dd { margin: 0; }
+.meeting-list a { color: var(--turquoise-dark); text-decoration: underline; }
+.meeting-archive { margin-bottom: 16px; }
+.meeting-archive summary { cursor: pointer; }
+.media-slot.photo-slot { padding: 0; }
+.media-slot.photo-slot::before, .media-slot.photo-slot::after { content: none; }
+.media-slot.photo-slot .cover-image { position: absolute; inset: 0; min-height: 0; border-radius: inherit; }
+.hero-visual .photo-slot img { object-position: center 65%; }
+img.person-avatar { object-fit: cover; }
+
+.contact-meetings { margin-top: 45px; }
+
+.hero-meetings-link { margin-top: 18px; }
