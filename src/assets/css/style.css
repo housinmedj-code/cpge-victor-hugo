@@ -396,3 +396,9 @@ img.person-avatar { object-fit: cover; }
 .contact-meetings { margin-top: 45px; }
 
 .hero-meetings-link { margin-top: 18px; }
+
+/* Légendes des photos d’illustration et crédits. */
+.photo-with-caption { margin: 0; }
+.photo-with-caption figcaption { z-index: 1; width: 100%; padding: .35rem .6rem; background: #203239; color: #fff; font-size: .73rem; line-height: 1.35; }
+.photo-with-caption figcaption a { color: inherit; text-decoration: underline; }
+.photo-with-caption figcaption a:focus-visible { outline-color: white; outline-offset: 2px; }
