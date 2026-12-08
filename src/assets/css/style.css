@@ -267,6 +267,18 @@ strong { color: var(--ink); }
 .site-footer p { color: #DBE6E8; font-size: .9rem; }
 .site-footer a { color: #EAF5F6; }
 .site-footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.footer-socials { display: flex; flex-wrap: wrap; gap: 8px; }
+.footer-socials a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #6F8C96;
+  border-radius: 50%;
+}
+.footer-socials a:hover,
+.footer-socials a:focus-visible { background: #35535E; }
+.footer-socials a:focus-visible { outline: 2px solid #EAF5F6; outline-offset: 2px; }
 .footer-bottom { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: 21px; border-top: 1px solid #41606A; font-size: .77rem; color: #CCDADC; }
 .footer-bottom-links { display: flex; flex-wrap: wrap; gap: 22px; }
 
@@ -354,6 +366,8 @@ strong { color: var(--ink); }
 
 /* V2 — sections éditoriales */
 .page-hero-grid--single { grid-template-columns: minmax(0,1fr); max-width: 820px; }
+.page-hero-grid--single h1,
+.page-hero-grid--single .lead { margin-inline: auto; }
 .page-hero-grid--single .lead { max-width: 770px; }
 .pathway a.path-box { text-decoration: none; color: inherit; transition: border-color .2s, transform .2s; }
 .pathway a.path-box:hover, .pathway a.path-box:focus-visible { border-color: var(--turquoise-dark); transform: translateY(-2px); }
@@ -388,6 +402,7 @@ body .page-hero,
 .meeting-archive { margin-bottom: 16px; }
 .meeting-archive summary { cursor: pointer; }
 .media-slot.photo-slot { padding: 0; }
+figure.photo-slot { margin: 0; }
 .media-slot.photo-slot::before, .media-slot.photo-slot::after { content: none; }
 .media-slot.photo-slot .cover-image { position: absolute; inset: 0; min-height: 0; border-radius: inherit; }
 .hero-visual .photo-slot img { object-position: center 65%; }
@@ -396,9 +411,3 @@ img.person-avatar { object-fit: cover; }
 .contact-meetings { margin-top: 45px; }
 
 .hero-meetings-link { margin-top: 18px; }
-
-/* Légendes des photos d’illustration et crédits. */
-.photo-with-caption { margin: 0; }
-.photo-with-caption figcaption { z-index: 1; width: 100%; padding: .35rem .6rem; background: #203239; color: #fff; font-size: .73rem; line-height: 1.35; }
-.photo-with-caption figcaption a { color: inherit; text-decoration: underline; }
-.photo-with-caption figcaption a:focus-visible { outline-color: white; outline-offset: 2px; }
